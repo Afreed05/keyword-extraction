@@ -1,5 +1,8 @@
 # app.py
 # Main Streamlit app. Chalane ke liye: streamlit run app.py
+import nltk
+for pkg in ["punkt","punkt_tab","stopwords","wordnet","omw-1.4","averaged_perceptron_tagger","averaged_perceptron_tagger_eng","vader_lexicon"]:
+    nltk.download(pkg, quiet=True)
 
 import re
 import streamlit as st
