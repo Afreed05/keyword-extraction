@@ -1,0 +1,7 @@
+Keyword extraction is the task of automatically identifying the most important words and phrases in a document. Good keywords summarize the content of a text and help readers understand the main topics quickly. Search engines, digital libraries, and recommendation systems use keywords to index and retrieve documents efficiently.
+
+Statistical methods such as TF-IDF measure how important a word is by comparing its frequency in one document against its frequency across many documents. Words that appear often in a single document but rarely elsewhere receive high scores. This simple approach works well, but it ignores the meaning and order of words.
+
+Graph-based methods like TextRank build a network of words, where two words are connected if they appear close together in the text. The algorithm then runs a ranking process similar to PageRank, and the most connected words become the keywords. Rule-based methods such as RAKE split the text at stopwords and punctuation, and then score the remaining candidate phrases.
+
+Researchers are still studying better ways of extracting keywords, because every algorithm has strengths and weaknesses. Evaluating these algorithms on annotated datasets with precision, recall, and F1 score helps compare their performance fairly.

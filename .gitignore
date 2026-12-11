@@ -1,0 +1,18 @@
+# Virtual environment (GitHub par nahi jaata)
+venv/
+
+# Python ki cache files
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Dataset ki raw files (license verify hone ke baad decide karenge)
+data/raw/
+
+# Editor / OS files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Dataset ke keyphrases wali file (license clear nahi)
+results/details.json
